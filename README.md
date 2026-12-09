@@ -93,21 +93,15 @@ host compatibility manifests and `.mcp.json`.
 
 ## Install in your project
 
-From your project root, run setup once the installer is published to the npm
-registry. The first command sets up Codex, Claude Code, and Cursor; the others
-set up one client:
-
-```sh
-npx @mintgg/setup
-npx @mintgg/setup --agent codex
-npx @mintgg/setup --agent claude-code
-npx @mintgg/setup --agent cursor
-```
-
-You can also run the versioned package from GitHub Releases:
+From your project root, run the versioned installer from GitHub Releases. The
+first command sets up Codex, Claude Code, and Cursor; the others set up one
+client:
 
 ```sh
 npx https://github.com/mintdotgg/mint-agent-skills/releases/download/v0.2.0/mintgg-setup-0.2.0.tgz
+npx https://github.com/mintdotgg/mint-agent-skills/releases/download/v0.2.0/mintgg-setup-0.2.0.tgz --agent codex
+npx https://github.com/mintdotgg/mint-agent-skills/releases/download/v0.2.0/mintgg-setup-0.2.0.tgz --agent claude-code
+npx https://github.com/mintdotgg/mint-agent-skills/releases/download/v0.2.0/mintgg-setup-0.2.0.tgz --agent cursor
 ```
 
 Without `--agent`, setup configures Codex, Claude Code, and Cursor together.
