@@ -276,3 +276,9 @@ The Claude Code plugin manifest is `.claude-plugin/plugin.json`. The package roo
 
 - `skills/` for shared generation instructions
 - `.mcp.json` for the Mint remote MCP server
+
+## Documentation & Resources
+
+- [Mint MCP setup guides](https://docs.mint.gg/integrations/mcp) (`https://mcp.mint.gg/mcp` full catalog & `https://mcp.mint.gg/mcp/3d` 3D-only Modeler endpoint)
+- Client guides: [Claude](https://docs.mint.gg/integrations/claude) · [Claude Code](https://docs.mint.gg/integrations/claude-code) · [Codex](https://docs.mint.gg/integrations/codex) · [Cursor](https://docs.mint.gg/integrations/cursor) · [Factory Droid](https://docs.mint.gg/integrations/factory) · [Perplexity](https://docs.mint.gg/integrations/perplexity) · [VS Code](https://docs.mint.gg/integrations/vs-code) · [Gemini & Antigravity](https://docs.mint.gg/integrations/gemini)
+- [No-subscription Credit Packs from $5](https://mint.gg/packs) (never expire) · [Pricing & Credits guide](https://docs.mint.gg/guides/pricing-credits-and-packs) · [8,900+ Free CC0 3D models](https://mint.gg/free-3d-models)
