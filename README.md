@@ -104,6 +104,14 @@ npx https://github.com/mintdotgg/mint-agent-skills/releases/download/v0.2.0/mint
 npx https://github.com/mintdotgg/mint-agent-skills/releases/download/v0.2.0/mintgg-setup-0.2.0.tgz --agent cursor
 ```
 
+To check the download before running it, compare its SHA-256 with the digest GitHub shows for the release asset:
+
+```sh
+curl -fsSLO https://github.com/mintdotgg/mint-agent-skills/releases/download/v0.2.0/mintgg-setup-0.2.0.tgz
+echo "fb619ad2d241a341617c4ccdcb7c5c012ce6b014d229128733c2156b89609506  mintgg-setup-0.2.0.tgz" | shasum -a 256 -c
+npx --package="$PWD/mintgg-setup-0.2.0.tgz" -- mint-setup
+```
+
 Without `--agent`, setup configures Codex, Claude Code, and Cursor together.
 Add `--agent codex`, `--agent claude-code`, or `--agent cursor` (repeat or
 comma-separate for several) to target specific clients. Setup installs
