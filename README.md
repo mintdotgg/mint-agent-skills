@@ -271,6 +271,25 @@ The Claude Code plugin manifest is `.claude-plugin/plugin.json`. The package roo
 - `skills/` for shared generation instructions
 - `.mcp.json` for the Mint remote MCP server
 
+### Hermes Agent
+
+Hermes loads the root `plugin.json`, `mcp.json` and `skills/` as an Agent Plugins v1 package. Install it from the Hermes plugin catalog, then sign in once with your Mint account:
+
+```bash
+hermes plugins install mint
+hermes mcp login mint
+```
+
+What the package does in Hermes:
+
+- It is configuration and skills only. Hermes runs no code from this repository; `bin/mint-setup.mjs` is the setup helper for Codex, Claude Code and Cursor and is not used by Hermes.
+- Every Mint tool call goes to Mint's hosted MCP server at `https://mcp.mint.gg/mcp`, operated by Mint, and acts on the signed-in Mint account. A Mint account is required.
+- Generation tools spend that account's Mint Credits. Read tools (account, Credits balance, assets, artifact links) do not.
+- Prompts, reference images you upload and generated assets are stored in your Mint account. Tool results enter the Hermes session and reach your model provider.
+- Hermes stores and refreshes the OAuth tokens. The package stores no credentials and sends no telemetry.
+- The package marks the `mint` server untrusted, so Hermes asks before each write-capable call and refuses those calls in unattended runs.
+- The tool list is served by `mcp.mint.gg` at run time, so a pinned commit of this repository does not cover it.
+
 ## Documentation & Resources
 
 - [Mint MCP setup guides](https://docs.mint.gg/integrations/mcp) (`https://mcp.mint.gg/mcp` full catalog & `https://mcp.mint.gg/mcp/3d` 3D-only Modeler endpoint)
