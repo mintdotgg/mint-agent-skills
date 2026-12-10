@@ -281,7 +281,7 @@ The Claude Code plugin manifest is `.claude-plugin/plugin.json`. The package roo
 
 ### Hermes Agent
 
-Hermes loads the root `plugin.json`, `mcp.json` and `skills/` as an Agent Plugins v1 package. Install it from the Hermes plugin catalog, then sign in once with your Mint account:
+Hermes loads the root `plugin.json`, `mcp.json` and `skills/` as an Agent Plugins v1 package. Mint's entry in the Hermes plugin catalog is pending review. Once the catalog lists it, install it and sign in once with your Mint account:
 
 ```bash
 hermes plugins install mint
