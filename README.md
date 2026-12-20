@@ -295,7 +295,7 @@ The Claude Code plugin manifest is `.claude-plugin/plugin.json`. The package roo
 
 ### Hermes Agent
 
-Hermes loads the root `plugin.json`, `mcp.json` and `skills/` as an Agent Plugins v1 package. Mint's entry in the Hermes plugin catalog is pending review. Once the catalog lists it, install it and sign in once with your Mint account:
+Hermes loads the root `plugin.json`, `mcp.json` and `skills/` as an Agent Plugins v1 package. Mint's entry is merged in the Hermes plugin catalog ([NousResearch/hermes-agent#167653](https://github.com/NousResearch/hermes-agent/pull/167653), merged Dec 11, 2026). Install it and sign in once with your Mint account:
 
 ```bash
 hermes plugins install mint
@@ -321,4 +321,4 @@ What the package does in Hermes:
 - [Game-Ready Assets Checklist](https://mint.gg/game-ready-assets) · [Free STL 3D Models (CC0)](https://mint.gg/free-3d-models/format/stl) (GLB on every model page; direct FBX, OBJ+MTL, STL & USDZ on eligible Mint originals, no account)
 - [Best AI 3D Model Generator Right Now (Dec 2026)](https://mint.gg/best-ai-3d-model-generators) · [Meshy vs Tripo vs Rodin vs Hunyuan3D Comparison](https://mint.gg/compare/meshy-vs-tripo-vs-rodin-vs-hunyuan3d) · [Measured 4-Generator ISS GLB Study](https://mint.gg/compare/mint-vs-meshy-tripo-rodin)
 - [AI 3D Prompt Library (1,800 prompts)](https://mint.gg/prompts) · [Text-to-3D Prompt Guide](https://mint.gg/guides/3d-model-prompt-guide) · [Prompt Catalog JSON](https://mint.gg/prompts/catalog.json)
-- [No-subscription Credit Packs from $5](https://mint.gg/packs) (never expire) · [Pricing & Credits guide](https://docs.mint.gg/guides/pricing-credits-and-packs) · [8,500+ Free CC0 3D models](https://mint.gg/free-3d-models) ([Three.js](https://mint.gg/free-3d-models/for/three-js) · [Blender](https://mint.gg/free-3d-models/for/blender) — GLB on every model page; direct FBX, OBJ+MTL, STL & USDZ on eligible Mint originals, no account)
+- [No-subscription Credit Packs from $5](https://mint.gg/packs) (never expire) · [Pricing & Credits guide](https://docs.mint.gg/guides/pricing-credits-and-packs) · [9,251 Free CC0 3D models](https://mint.gg/free-3d-models) ([Three.js](https://mint.gg/free-3d-models/for/three-js) · [Blender](https://mint.gg/free-3d-models/for/blender) — 8,529 Mint originals + 722 external CC0 GLB imports; GLB on every model page; direct FBX, OBJ+MTL, STL & USDZ on eligible Mint originals, no account)

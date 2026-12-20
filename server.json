@@ -2,14 +2,16 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "gg.mint.mcp/mcp",
   "title": "Mint MCP Server",
-  "description": "Generate 3D models, worlds, PBR materials, and coordinated asset packs from AI agents.",
+  "description": "Remote OAuth MCP: generate & revise GLB 3D models, materials, packs & worlds (paid Credits).",
   "websiteUrl": "https://mcp.mint.gg",
   "version": "0.1.0",
   "icons": [
     {
       "src": "https://mcp.mint.gg/brand/mint_icon_mint.png",
       "mimeType": "image/png",
-      "sizes": ["600x600"]
+      "sizes": [
+        "600x600"
+      ]
     }
   ],
   "remotes": [
@@ -17,5 +19,9 @@
       "type": "streamable-http",
       "url": "https://mcp.mint.gg/mcp"
     }
-  ]
+  ],
+  "repository": {
+    "url": "https://github.com/mintdotgg/mint-agent-skills",
+    "source": "github"
+  }
 }
