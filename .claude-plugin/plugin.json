@@ -5,7 +5,22 @@
   "author": {
     "name": "Mint"
   },
+  "homepage": "https://mcp.mint.gg",
+  "repository": "https://github.com/mintdotgg/mint-agent-skills",
   "license": "Proprietary",
   "icon": "./assets/mint_icon_mint.png",
-  "privacyPolicyUrl": "https://docs.mint.gg/privacy"
+  "privacyPolicyUrl": "https://docs.mint.gg/privacy",
+  "keywords": [
+    "mint",
+    "mcp",
+    "model-context-protocol",
+    "3d",
+    "3d-models",
+    "glb",
+    "worlds",
+    "pbr-materials",
+    "threejs",
+    "blender",
+    "agent-skills"
+  ]
 }

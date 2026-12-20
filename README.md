@@ -18,8 +18,9 @@ The Mint MCP server lets AI agents use Mint as an asset pipeline layer: organize
 
 This package bundles:
 
-- MCP server metadata and client config for `https://mcp.mint.gg/mcp`
-- Two shared agent skills:
+- MCP server metadata and client config for `https://mcp.mint.gg/mcp` (full catalog via `.mcp.json` and `server.json`) and `https://mcp.mint.gg/mcp/3d` (focused 3D endpoint via `mcp.json`)
+- Three shared agent skills:
+  - `mint-3d` for the focused `/mcp/3d` workflow (text-to-3D generation, revision, 3D viewer, GLB download, and scope limits)
   - `mint-generate` for creation, reference images, revision, approval, derivative actions, artifact download, and chat handoff
   - `mint-read` for account, credits, assets, statuses, artifact listings, and Mint links
 - A portable Agent Plugins manifest for ChatGPT and Codex
@@ -96,14 +97,15 @@ and host a reviewer-accessible demo. The packaged scenarios describe expected
 behaviors; they are not completed test results. Once those materials are ready,
 upload the portable ZIP to the
 [OpenAI Plugins dashboard](https://platform.openai.com/plugins), connect
-`https://mcp.mint.gg/mcp` using OAuth, complete domain verification, and test the
+`https://mcp.mint.gg/mcp/3d` using OAuth, complete domain verification, and test the
 saved version. Supply reviewer access through the secure dashboard fields before
 submitting. See the
 [submission guide](https://developers.openai.com/plugins/deploy/submission).
 
-The portable ZIP contains the root manifest, portable MCP configuration,
-README, shared skills, and icons. The source package additionally retains the
-host compatibility manifests and `.mcp.json`.
+The portable ZIP for the Mint 3D listing contains the root manifest, the
+portable MCP configuration (`https://mcp.mint.gg/mcp/3d`), the `mint-3d` skill
+and icons; this README is not in it. The source package additionally retains
+the host compatibility manifests and `.mcp.json`.
 
 ## Install in your project
 
@@ -166,6 +168,11 @@ npx --package=/absolute/path/to/mintgg-setup-0.2.0.tgz -- mint-setup
 ```
 
 ## Skills
+
+Use `mint-3d` when connected to Mint's focused `/mcp/3d` endpoint:
+
+- generate or revise a textured GLB model from a text description with an agreed Credit cap
+- open owned models in the interactive 3D viewer, list models, check Credits, download GLB artifacts, and state `/mcp/3d` scope limits
 
 Use `mint-generate` when the user wants to create or change Mint output:
 
@@ -255,7 +262,8 @@ Mint CDN URL and SparkJS loader contract.
 
 The portable `plugin.json` and `mcp.json` are the primary ChatGPT and Codex
 entry points. The source package also retains compatibility metadata pointing
-at the same shared `skills/` directory and `.mcp.json` config:
+at the same shared `skills/` directory and MCP server config (`mcp.json` for
+Codex Mint 3D; `.mcp.json` for Cursor and Claude Code):
 
 - `.codex-plugin/plugin.json`
 - `.cursor-plugin/plugin.json`
@@ -269,8 +277,8 @@ Codex uses the root `plugin.json` and its `extensions.com.openai` listing
 metadata, discovers `skills/`, and loads the production server from `mcp.json`.
 The `.codex-plugin/plugin.json` compatibility manifest points older clients at:
 
-- `skills/` for `mint-generate` and `mint-read`
-- `.mcp.json` for the Mint remote MCP server
+- `skills/` for `mint-3d`, `mint-generate`, and `mint-read`
+- `mcp.json` for the Mint 3D remote MCP server (`https://mcp.mint.gg/mcp/3d`)
 
 Codex-specific guidance belongs in the skills only when it is stable host behavior. Do not include local debugging workarounds in public skill text.
 
@@ -305,12 +313,18 @@ hermes mcp login mint
 What the package does in Hermes:
 
 - It is configuration and skills only. Hermes runs no code from this repository; `bin/mint-setup.mjs` is the setup helper for Codex, Claude Code and Cursor and is not used by Hermes.
-- Every Mint tool call goes to Mint's hosted MCP server at `https://mcp.mint.gg/mcp`, operated by Mint, and acts on the signed-in Mint account. A Mint account is required.
+- Every Mint tool call goes to the Mint-operated MCP server named in `mcp.json`, `https://mcp.mint.gg/mcp/3d`. That is Mint's 3D endpoint, covering 3D model generation, viewing and downloads; it does not include the image, video and audio tools of the full `https://mcp.mint.gg/mcp` endpoint. Calls act on the signed-in Mint account, so a Mint account is required.
 - Generation tools spend that account's Mint Credits. Read tools (account, Credits balance, assets, artifact links) do not.
 - Prompts, reference images you upload and generated assets are stored in your Mint account. Tool results enter the Hermes session and reach your model provider.
 - Hermes stores and refreshes the OAuth tokens. The package stores no credentials and sends no telemetry.
 - The package marks the `mint` server untrusted, so Hermes asks before each write-capable call and refuses those calls in unattended runs.
 - The tool list is served by `mcp.mint.gg` at run time, so a pinned commit of this repository does not cover it.
+
+## Endpoint note (`server.json` vs plugin manifests)
+
+- `server.json` publishes `https://mcp.mint.gg/mcp` (enforced by `mcp-public-content.test.ts`).
+- `mcp.json` and `plugin.json` target `https://mcp.mint.gg/mcp/3d` for the focused 3D tool surface.
+- AI model generation requires a Mint account and paid Credits.
 
 ## Documentation & Resources
 

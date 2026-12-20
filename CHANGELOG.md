@@ -2,6 +2,19 @@
 
 <!-- releases -->
 
+## 0.2.1 - 2026-12-10
+
+- Connect to Mint's 3D endpoint (https://mcp.mint.gg/mcp/3d): make a 3D model from a text description, revise it, open it in the interactive 3D viewer and download its GLB.
+- No image, video or audio generation in this listing.
+- Host-neutral wording and a single Mint 3D skill.
+- Realistic build times: a Low build usually takes 5 to 20 minutes, so check on a new model in a follow-up message. You get the GLB link even when the viewer cannot be shown, and Mint 3D says what it does not do.
+
+## 0.2.0 - 2026-12-09
+
+- Connect to Mint's 3D endpoint (https://mcp.mint.gg/mcp/3d): make a 3D model from a text description, revise it, open it in the interactive 3D viewer and download its GLB.
+- No image, video or audio generation in this listing.
+- Host-neutral wording and a single Mint 3D skill.
+
 ## 0.1.3 - 2026-11-20
 
 - Guide Modeler generation from an explicit Credit cap through GLB delivery and billing settlement.

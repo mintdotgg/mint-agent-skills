@@ -16,7 +16,14 @@
     "generation",
     "models",
     "worlds",
-    "audio"
+    "audio",
+    "model-context-protocol",
+    "3d-models",
+    "glb",
+    "pbr-materials",
+    "threejs",
+    "blender",
+    "agent-skills"
   ],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json"

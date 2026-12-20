@@ -1,7 +1,7 @@
 {
   "name": "mint",
-  "version": "0.1.3",
-  "description": "Create and view 3D models, worlds, asset packs, materials, images, video, and audio through Mint MCP.",
+  "version": "0.2.1",
+  "description": "Make 3D models from text with Mint, revise them, view them in 3D and download GLB files.",
   "author": {
     "name": "Mint",
     "url": "https://mint.gg"
@@ -12,25 +12,25 @@
   "keywords": [
     "mint",
     "3d",
+    "3d-models",
+    "glb",
     "mcp",
-    "generation",
-    "models",
-    "worlds",
-    "audio"
+    "text-to-3d",
+    "modeler"
   ],
   "skills": "./skills/",
-  "mcpServers": "./.mcp.json",
+  "mcpServers": "./mcp.json",
   "interface": {
-    "displayName": "Mint",
-    "shortDescription": "Create and view 3D assets",
-    "longDescription": "Mint helps game developers, 3D artists, and creators generate and view digital assets from chat. Create 3D models, worlds, asset packs, and materials from text or reference images. You can also create images, video, and audio. Open GLB models and Gaussian splat PLY files in interactive 3D viewers. Browse your Mint library and community creations, preview assets in chat, and download available files. A Mint account is required. Mint MCP does not support exact mesh editing or publication to external marketplaces.",
+    "displayName": "Mint 3D",
+    "shortDescription": "Make 3D models from text",
+    "longDescription": "Mint 3D turns a short description into a 3D model you can use. Describe an object, such as a wooden treasure chest, a stone lighthouse or a low-poly car, and Mint Modeler builds a textured GLB model. Revise it in plain words, open it in an interactive 3D viewer right in the chat, and download the GLB for Blender, Unity, Unreal, Godot, three.js and other 3D tools. You can also browse the models in your Mint library. A Mint account is required. Building or revising a model uses Credits in your Mint account, up to a limit you approve for each request; browsing, viewing and downloading do not. Mint 3D does not make images, video or audio, does not edit individual vertices, and does not publish to outside marketplaces.",
     "developerName": "Mint",
     "category": "Creativity",
     "capabilities": [
-      "Browse library",
-      "Create assets",
-      "Read assets",
-      "Download artifacts",
+      "Create 3D models",
+      "Revise models",
+      "View models in 3D",
+      "Download GLB files",
       "Check credits"
     ],
     "websiteURL": "https://mint.gg",
@@ -38,9 +38,9 @@
     "privacyPolicyURL": "https://docs.mint.gg/privacy",
     "termsOfServiceURL": "https://docs.mint.gg/terms-of-service",
     "defaultPrompt": [
-      "Create a 3D model in Mint.",
-      "Check my Mint credits.",
-      "Show me my latest Mint assets."
+      "Make a low-poly wooden rowboat with Mint.",
+      "List my latest Mint models with their status.",
+      "Check my Mint credits."
     ],
     "brandColor": "#0D9488",
     "composerIcon": "./assets/mint_icon_mint.png",
