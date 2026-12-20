@@ -314,8 +314,10 @@ What the package does in Hermes:
 
 ## Documentation & Resources
 
-- [Mint MCP setup guides](https://docs.mint.gg/integrations/mcp) (`https://mcp.mint.gg/mcp` full catalog & `https://mcp.mint.gg/mcp/3d` 3D-only Modeler endpoint)
+- [3D Model Generation MCP Server](https://mint.gg/3d-mcp-server) · [Mint MCP setup guides](https://docs.mint.gg/integrations/mcp) (`https://mcp.mint.gg/mcp` full catalog & `https://mcp.mint.gg/mcp/3d` 3D-only Modeler endpoint)
 - Client guides: [Claude](https://docs.mint.gg/integrations/claude) · [Claude Code](https://docs.mint.gg/integrations/claude-code) · [Codex](https://docs.mint.gg/integrations/codex) · [Cursor](https://docs.mint.gg/integrations/cursor) · [Factory Droid](https://docs.mint.gg/integrations/factory) · [Perplexity](https://docs.mint.gg/integrations/perplexity) · [VS Code](https://docs.mint.gg/integrations/vs-code) · [Gemini & Antigravity](https://docs.mint.gg/integrations/gemini)
+- Browser AI 3D generation (Mint account + paid Credits; Low builds use up to 2,000 Credits; Credit Packs from $5): [Online AI 3D model generator](https://mint.gg/free-ai-3d-model-generator) · [Image to 3D](https://mint.gg/free-image-to-3d) · [Text to 3D](https://mint.gg/free-text-to-3d)
+- Free local browser tools (no upload, no account): [Online 3D Viewer](https://mint.gg/3d-viewer) · [GLB to FBX Converter](https://mint.gg/glb-to-fbx)
 - [Best AI 3D Model Generator Right Now (Dec 2026)](https://mint.gg/best-ai-3d-model-generators) · [Meshy vs Tripo vs Rodin vs Hunyuan3D Comparison](https://mint.gg/compare/meshy-vs-tripo-vs-rodin-vs-hunyuan3d) · [Measured 4-Generator ISS GLB Study](https://mint.gg/compare/mint-vs-meshy-tripo-rodin)
 - [AI 3D Prompt Library (1,800 prompts)](https://mint.gg/prompts) · [Text-to-3D Prompt Guide](https://mint.gg/guides/3d-model-prompt-guide) · [Prompt Catalog JSON](https://mint.gg/prompts/catalog.json)
-- [No-subscription Credit Packs from $5](https://mint.gg/packs) (never expire) · [Pricing & Credits guide](https://docs.mint.gg/guides/pricing-credits-and-packs) · [8,500+ Free CC0 3D models](https://mint.gg/free-3d-models)
+- [No-subscription Credit Packs from $5](https://mint.gg/packs) (never expire) · [Pricing & Credits guide](https://docs.mint.gg/guides/pricing-credits-and-packs) · [8,500+ Free CC0 3D models](https://mint.gg/free-3d-models) ([Three.js](https://mint.gg/free-3d-models/for/three-js) · [Blender](https://mint.gg/free-3d-models/for/blender) — GLB on every model page; direct FBX, OBJ+MTL, STL & USDZ on eligible Mint originals, no account)
