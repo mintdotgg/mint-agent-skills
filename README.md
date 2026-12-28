@@ -3,19 +3,37 @@
 **Mint MCP** is a hosted **3D MCP server** (`https://mcp.mint.gg/mcp` and 3D-only `https://mcp.mint.gg/mcp/3d`) over Streamable HTTP with OAuth — no API keys, client secrets, or local GPU required. Connect Claude Desktop, Claude Code, Cursor, Codex CLI, Antigravity, VS Code, Windsurf, or Hermes to generate and revise textured **GLB 3D models**, inspect them in an interactive viewer, and download files for **Blender MCP**, **Unity**, **Unreal Engine**, **Godot**, and **Three.js**.
 
 - **Free with no account:** Browse and download **9,251 free CC0 3D models** (`8,529` Mint originals + `722` external CC0 GLB imports; GLB on every model page, direct FBX, OBJ+MTL, STL & USDZ on eligible Mint originals) plus **6,647 verified live transparent PNG cutouts**, and run local browser 3D tools with zero uploads.
+- **Free MCP tools (0 Credits):** Connect `https://mcp.mint.gg/mcp` for `search_free_3d_models`, `show_free_3d_model`, and `make_simple_3d_model` at **0 Credits**, or use the separate no-account **Free 3D Library MCP** (`https://mcp.mint.gg/mcp/library`) and no-key **Search JSON API** (`https://mint.gg/free-3d-models/search.json`).
 - **Paid Credits for custom AI generation:** Text-to-3D, image-to-3D, revisions, Gaussian splat worlds, PBR materials, asset packs, animation, images, audio, and video require an active Mint account and sufficient **Mint Credits** (non-expiring Credit Packs start at `$5` at [mint.gg/packs](https://mint.gg/packs); [plans & pricing](https://docs.mint.gg/guides/pricing-credits-and-packs)). Read-only MCP calls (`who_am_i`, `get_credits_balance`, `list_my_assets`, `open_model`) use **0 Credits**.
 
 ## 2026 3D MCP Capability Matrix
 
 | Capability | Access & Cost | Endpoint / Tool Surface | Formats & Notes |
 | --- | --- | --- | --- |
-| **CC0 3D Model Library** (`9,251` models: `8,529` Mint originals + `722` external CC0 GLB imports) | **Free** · No account · Commercial CC0 1.0 | Web ([mint.gg/free-3d-models](https://mint.gg/free-3d-models)) & [Mint Blender add-on](https://docs.mint.gg/integrations/blender-addon) | GLB on every model page; direct FBX, OBJ+MTL, STL & USDZ on eligible Mint originals |
+| **CC0 3D Model Library & Simple 3D Maker** (`9,251` models: `8,529` Mint originals + `722` external CC0 GLB imports) | **Free** · Zero Credits · Commercial CC0 1.0 | `https://mcp.mint.gg/mcp` (`search_free_3d_models`, `show_free_3d_model`, `make_simple_3d_model`), no-account `https://mcp.mint.gg/mcp/library` (700+ human-made/scanned), [Search JSON API](https://mint.gg/free-3d-models/search.json?q=pine+tree) ([OpenAPI](https://mint.gg/free-3d-models/openapi.json)), Web ([mint.gg/free-3d-models](https://mint.gg/free-3d-models)) & [Mint Blender add-on](https://docs.mint.gg/integrations/blender-addon) | GLB on every model page; direct FBX, OBJ+MTL, STL & USDZ on eligible Mint originals |
 | **Verified Live Transparent PNG Cutouts** (`6,647` assets) | **Free** · No account · Commercial CC0 1.0 | Mint CC0 catalog | Ready-to-composite transparent PNG cutouts paired with 3D assets |
 | **Local Browser 3D Tools** (zero upload, client-side) | **Free** · No sign-up | [3D Viewer](https://mint.gg/3d-viewer) · [STL Viewer](https://mint.gg/stl-viewer) · [glTF Validator](https://mint.gg/gltf-validator) · [GLB to FBX](https://mint.gg/glb-to-fbx) · [GLB to STL](https://mint.gg/glb-to-stl) · [GLB to OBJ](https://mint.gg/glb-to-obj) · [STL Editor](https://mint.gg/stl-editor) | Also: [Polygon Reducer](https://mint.gg/polygon-reducer), [FBX Viewer](https://mint.gg/fbx-viewer), [3MF Viewer](https://mint.gg/3mf-viewer), [STL Repair](https://mint.gg/stl-repair), [glTF to FBX](https://mint.gg/gltf-to-fbx), [OBJ to GLB](https://mint.gg/obj-to-glb), [Gridfinity](https://mint.gg/gridfinity-generator), [Lithophane](https://mint.gg/lithophane-maker) |
 | **Custom AI Text-to-3D & Revisions (Modeler)** | **Paid Credits** · Mint OAuth required | `https://mcp.mint.gg/mcp/3d` or `/mcp` (`start_modeler_generation`, `revise_modeler_model`, `open_model`) | Textured static **GLB**; Low reserves 2,000 Credits, Medium 8,000, High 25,000, Max 100,000, Ultra 625,000 (charged actual usage up to cap) |
 | **Full AI Asset Pipeline** (image-to-3D, worlds, PBR materials, packs, rigging/animation, images, audio, video) | **Paid Credits** · Mint OAuth required | `https://mcp.mint.gg/mcp` | GLB, PBR maps, SparkJS RAD world manifests + collider GLB, rigged/animated outputs (Modeler itself does not rig or animate) |
 | **REST Format Conversion API** | Mint account / API access | [3D Model API](https://mint.gg/3d-model-api) (`POST /v1/models/{modelId}:convert`) | Converts finished assets to `glb`, `fbx`, `obj`, `stl`, `usdz` |
-| **Local Blender Scene Control** (optional pairing) | **Free** · Local Blender + Python | Community `uvx blender-mcp` (unaffiliated with Blender Foundation) or Blender Lab's server | Live mesh edits, modifiers, lighting, materials, and exports on local `.blend` scenes |
+| **Local Blender Scene Control** (optional pairing) | **Free** · Local Blender + Python | Community `uvx mcp-for-blender` (unaffiliated with Blender Foundation) or Blender Lab's server | Live mesh edits, modifiers, lighting, materials, and exports on local `.blend` scenes |
+
+## Try a free 3D model first (0 Credits)
+
+Every endpoint below works without spending Credits:
+
+- **Full Mint MCP (`https://mcp.mint.gg/mcp`):** `search_free_3d_models`, `show_free_3d_model`, and `make_simple_3d_model` run at **0 Credits** (even before signing in, and alongside paid Modeler generation once signed in). Try asking:
+  - *"Use Mint to find a free treasure chest and show me the preview and GLB download."*
+  - *"Build a small Three.js scene with free models from Mint: a cabin, pine trees and a campfire."*
+  - *"Use Mint to make a keychain with the name Emma and give me the GLB and STL."*
+- **No-account Free 3D Library MCP (`https://mcp.mint.gg/mcp/library`):** Searches and previews 700+ human-made and scanned CC0 GLBs with no Mint account and no OAuth — [Add Free 3D Models to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Mint+Free+3D+Models&connectorUrl=https%3A%2F%2Fmcp.mint.gg%2Fmcp%2Flibrary) · [Add to Cursor](https://cursor.com/link/mcp/install?name=mint-library&config=eyJ1cmwiOiJodHRwczovL21jcC5taW50LmdnL21jcC9saWJyYXJ5In0%3D) · [Setup guide](https://mcp.mint.gg/?utm_source=github&utm_medium=readme&utm_campaign=mint_agent_skills#free-library):
+
+```sh
+claude mcp add --transport http mint-library https://mcp.mint.gg/mcp/library
+codex mcp add mint-library --url https://mcp.mint.gg/mcp/library
+```
+
+- **No-API-key Search JSON API:** `curl -fsS 'https://mint.gg/free-3d-models/search.json?q=pine+tree&limit=3'` ([OpenAPI 3.1](https://mint.gg/free-3d-models/openapi.json) · [Full catalog JSON](https://mint.gg/free-3d-models/catalog.json)).
 
 ## Copy-Paste Streamable HTTP Configs
 
@@ -137,9 +155,9 @@ Add to `~/.codeium/windsurf/mcp_config.json` (swap `/mcp` for `/mcp/3d` for 3D-o
 
 Mint MCP generates and retrieves **textured GLB 3D models** with zero local DCC setup, then hands off cleanly to Blender and every major game engine.
 
-### Pair Mint MCP with Blender MCP (`uvx blender-mcp`)
+### Pair Mint MCP with Blender MCP (`uvx mcp-for-blender`)
 
-> **Project note:** “Blender MCP” refers to more than one project. Blender Lab publishes its own official server and add-on for Blender’s Python API; the separate community project `ahujasid/mcp-for-blender` (invoked via `uvx blender-mcp`) is unaffiliated with the Blender Foundation.
+> **Project note:** “Blender MCP” refers to more than one project. Blender Lab publishes its own official server and add-on for Blender’s Python API; the separate community project `ahujasid/mcp-for-blender` (invoked via `uvx mcp-for-blender`) is unaffiliated with the Blender Foundation.
 
 Run Mint MCP and a local Blender MCP server side by side so your agent creates textured meshes on Mint (paid Credits) or fetches free CC0 GLBs, then imports and edits geometry, UVs, rigs, or lighting inside Blender:
 
@@ -152,14 +170,14 @@ Run Mint MCP and a local Blender MCP server side by side so your agent creates t
     },
     "blender": {
       "command": "uvx",
-      "args": ["blender-mcp"]
+      "args": ["mcp-for-blender"]
     }
   }
 }
 ```
 
 1. **Source the mesh:** Generate a custom textured GLB via Mint MCP (agreeing on a Credit cap first), or grab a free CC0 asset from [Free CC0 3D Models for Blender](https://mint.gg/free-3d-models/for/blender) or the [Mint Blender add-on](https://docs.mint.gg/integrations/blender-addon) (Blender 4.2+, no account required for CC0).
-2. **Finish in Blender:** Import via `File → Import → glTF 2.0`, inspect polygon count/scale, decimate or rig, and re-export GLB/FBX/OBJ. Full comparison & setup: [Blender MCP vs Hosted 3D MCP Server](https://mint.gg/guides/blender-mcp).
+2. **Finish in Blender:** Import via `File → Import → glTF 2.0`, inspect polygon count/scale, decimate or rig, and re-export GLB/FBX/OBJ. Full comparison & setup: [Blender MCP vs Hosted 3D MCP Server](https://mint.gg/blender-mcp).
 
 ### Engine Import Pipelines
 
@@ -228,7 +246,7 @@ To test locally before publishing, run `pnpm pack` in this directory and execute
 ## Skills
 
 - **`mint-3d`** (`/mcp/3d`): generate or revise a textured GLB model from text with an agreed Credit cap, open owned models in the interactive 3D viewer, list models, check Credits, download GLB artifacts, and state `/mcp/3d` scope limits.
-- **`mint-generate`** (`/mcp`): start model, world, asset-pack, material, Image, or audio generation; edit owned finished Images as immutable derivatives; upload local image bytes to Mint CDN; revise/approve previews; regenerate failed final asset-pack items; optimize, retopologize, or animate succeeded models; fetch durable artifact/animation download URLs; continue in a Mint chat.
+- **`mint-generate`** (`/mcp`): start model, world, asset-pack, material, Image, or audio generation; edit owned finished Images as immutable derivatives; upload local image bytes to Mint CDN; revise/approve previews; regenerate failed final asset-pack items; optimize or animate succeeded models; fetch durable artifact/animation download URLs; continue in a Mint chat.
 - **`mint-read`** (`/mcp`): inspect identity, Credits, active/recent Projects, owned assets across types, statuses, preview images, handoff links, and artifact/animation descriptors without direct download URLs.
 
 ## Agent Workflow
@@ -241,7 +259,7 @@ To test locally before publishing, run `pnpm pack` in this directory and execute
 6. For wait tools, omit `timeout_ms` (`30000` default) or pass `<= 60000`; repeat short waits instead of inventing longer timeouts.
 7. Approve or revise previews when review mode is used. After final model generation, call `open_model` with its model ID (keep the Mint chat link as fallback when MCP Apps are unavailable).
 8. Regenerate only failed final items after partial asset-pack completion.
-9. Run derivative actions (optimize, retopologize, animate) only on succeeded assets.
+9. Run derivative actions (optimize, animate) only on succeeded assets.
 10. Poll animations with `get_model_animation` or `wait_for_model_animation`.
 11. Fetch manifests for code-project imports (`get_asset_artifact_manifest`, `get_asset_artifact_manifests`, or `get_model_animation_artifact_manifest`). Preserve `artifactId`, semantic `role`, Image dimensions/aspect ratio, and audio duration.
 12. For one selected file, list artifacts first (`list_asset_artifacts` + `get_asset_artifact`, or `list_model_animation_artifacts` + `get_model_animation_artifact`).
@@ -281,9 +299,10 @@ Hermes loads root `plugin.json`, `mcp.json` (`https://mcp.mint.gg/mcp/3d` — 3D
 
 ## Documentation & Resources
 
-- **MCP & API:** [3D MCP Server](https://mint.gg/3d-mcp-server) · [Mint MCP Setup Guides](https://docs.mint.gg/integrations/mcp) · [Blender MCP Guide](https://mint.gg/guides/blender-mcp) · [3D Model API](https://mint.gg/3d-model-api)
+- **MCP & API:** [3D MCP Server](https://mint.gg/3d-mcp-server) · [Mint MCP Setup Guides](https://docs.mint.gg/integrations/mcp) · [Blender MCP Guide](https://mint.gg/blender-mcp) · [3D Model API](https://mint.gg/3d-model-api)
 - **Client Guides:** [Claude](https://docs.mint.gg/integrations/claude) · [Claude Code](https://docs.mint.gg/integrations/claude-code) · [Codex](https://docs.mint.gg/integrations/codex) · [Cursor](https://docs.mint.gg/integrations/cursor) · [VS Code](https://docs.mint.gg/integrations/vs-code) · [Gemini & Antigravity](https://docs.mint.gg/integrations/gemini) · [Perplexity](https://docs.mint.gg/integrations/perplexity) · [Factory Droid](https://docs.mint.gg/integrations/factory) · [Blender Add-on](https://docs.mint.gg/integrations/blender-addon)
 - **Free CC0 3D Models (9,251 models; no account):** [All CC0 Models](https://mint.gg/free-3d-models) · [Blender](https://mint.gg/free-3d-models/for/blender) · [Unity](https://mint.gg/free-3d-models/for/unity) · [Unreal Engine](https://mint.gg/free-unreal-engine-3d-models) · [Godot](https://mint.gg/free-godot-3d-models) · [Three.js](https://mint.gg/free-3d-models/for/three-js) · [STL Models](https://mint.gg/free-3d-models/format/stl) (`8,529` Mint originals + `722` external CC0 GLB imports; plus `6,647` verified live transparent PNG cutouts)
 - **Free Local Browser Tools (no upload, no sign-up):** [3D Viewer](https://mint.gg/3d-viewer) · [STL Viewer](https://mint.gg/stl-viewer) · [glTF Validator](https://mint.gg/gltf-validator) · [GLB to FBX](https://mint.gg/glb-to-fbx) · [GLB to STL](https://mint.gg/glb-to-stl) · [GLB to OBJ](https://mint.gg/glb-to-obj) · [STL Editor](https://mint.gg/stl-editor) · [Polygon Reducer](https://mint.gg/polygon-reducer) · [FBX Viewer](https://mint.gg/fbx-viewer) · [3MF Viewer](https://mint.gg/3mf-viewer) · [STL Repair](https://mint.gg/stl-repair) · [glTF to FBX](https://mint.gg/gltf-to-fbx) · [OBJ to GLB](https://mint.gg/obj-to-glb) · [Gridfinity Generator](https://mint.gg/gridfinity-generator) · [Lithophane Maker](https://mint.gg/lithophane-maker)
 - **AI 3D Generation & Pricing (Mint account + paid Credits; Packs from $5):** [AI 3D Model Generator](https://mint.gg/ai-3d-model-generator) · [Image to 3D](https://mint.gg/image-to-3d) · [Text to 3D](https://mint.gg/text-to-3d) · [Credit Packs](https://mint.gg/packs) · [Pricing & Credits Guide](https://docs.mint.gg/guides/pricing-credits-and-packs)
 - **Guides & Comparisons:** [Game-Ready Assets Checklist](https://mint.gg/game-ready-assets) · [Best AI 3D Model Generators](https://mint.gg/best-ai-3d-model-generators) · [Meshy vs Tripo vs Rodin vs Hunyuan3D](https://mint.gg/compare/meshy-vs-tripo-vs-rodin-vs-hunyuan3d) · [Measured 4-Generator ISS GLB Study](https://mint.gg/compare/mint-vs-meshy-tripo-rodin) · [AI 3D Prompt Library (1,800 prompts)](https://mint.gg/prompts) · [Text-to-3D Prompt Guide](https://mint.gg/guides/3d-model-prompt-guide) · [Prompt Catalog JSON](https://mint.gg/prompts/catalog.json)
+- **Privacy, Terms & Support:** [Privacy Policy](https://docs.mint.gg/privacy) · [Terms of Service](https://docs.mint.gg/terms-of-service) · [Support](https://docs.mint.gg/support)
