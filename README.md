@@ -4,7 +4,7 @@
 
 - **Free with no account:** Browse and download **9,251 free CC0 3D models** (`8,529` Mint originals + `722` external CC0 GLB imports; GLB on every model page, direct FBX, OBJ+MTL, STL & USDZ on eligible Mint originals) plus **6,647 verified live transparent PNG cutouts**, and run local browser 3D tools with zero uploads.
 - **Free MCP tools (0 Credits):** Connect `https://mcp.mint.gg/mcp` for `search_free_3d_models`, `show_free_3d_model`, and `make_simple_3d_model` at **0 Credits**, or use the separate no-account **Free 3D Library MCP** (`https://mcp.mint.gg/mcp/library`) and no-key **Search JSON API** (`https://mint.gg/free-3d-models/search.json`).
-- **Paid Credits for custom AI generation:** Text-to-3D, image-to-3D, revisions, Gaussian splat worlds, PBR materials, asset packs, animation, images, audio, and video require an active Mint account and sufficient **Mint Credits** (non-expiring Credit Packs start at `$5` at [mint.gg/packs](https://mint.gg/packs); [plans & pricing](https://docs.mint.gg/guides/pricing-credits-and-packs)). Read-only MCP calls (`who_am_i`, `get_credits_balance`, `list_my_assets`, `open_model`) use **0 Credits**.
+- **Paid Credits for custom AI generation:** Text-to-3D, image-to-3D, revisions, PBR materials, asset packs, animation, images, audio, and video require an active Mint account and sufficient **Mint Credits** (non-expiring Credit Packs start at `$5` at [mint.gg/packs](https://mint.gg/packs); [plans & pricing](https://docs.mint.gg/guides/pricing-credits-and-packs)). Read-only MCP calls (`who_am_i`, `get_credits_balance`, `list_my_assets`, `open_model`) use **0 Credits**.
 
 ## 2026 3D MCP Capability Matrix
 
@@ -14,7 +14,7 @@
 | **Verified Live Transparent PNG Cutouts** (`6,647` assets) | **Free** · No account · Commercial CC0 1.0 | Mint CC0 catalog | Ready-to-composite transparent PNG cutouts paired with 3D assets |
 | **Local Browser 3D Tools** (zero upload, client-side) | **Free** · No sign-up | [3D Viewer](https://mint.gg/3d-viewer) · [STL Viewer](https://mint.gg/stl-viewer) · [glTF Validator](https://mint.gg/gltf-validator) · [GLB to FBX](https://mint.gg/glb-to-fbx) · [GLB to STL](https://mint.gg/glb-to-stl) · [GLB to OBJ](https://mint.gg/glb-to-obj) · [STL Editor](https://mint.gg/stl-editor) | Also: [Polygon Reducer](https://mint.gg/polygon-reducer), [FBX Viewer](https://mint.gg/fbx-viewer), [3MF Viewer](https://mint.gg/3mf-viewer), [STL Repair](https://mint.gg/stl-repair), [glTF to FBX](https://mint.gg/gltf-to-fbx), [OBJ to GLB](https://mint.gg/obj-to-glb), [Gridfinity](https://mint.gg/gridfinity-generator), [Lithophane](https://mint.gg/lithophane-maker) |
 | **Custom AI Text-to-3D & Revisions (Modeler)** | **Paid Credits** · Mint OAuth required | `https://mcp.mint.gg/mcp/3d` or `/mcp` (`start_modeler_generation`, `revise_modeler_model`, `open_model`) | Textured static **GLB**; Low reserves 2,000 Credits, Medium 8,000, High 25,000, Max 100,000, Ultra 625,000 (charged actual usage up to cap) |
-| **Full AI Asset Pipeline** (image-to-3D, worlds, PBR materials, packs, rigging/animation, images, audio, video) | **Paid Credits** · Mint OAuth required | `https://mcp.mint.gg/mcp` | GLB, PBR maps, SparkJS RAD world manifests + collider GLB, rigged/animated outputs (Modeler itself does not rig or animate) |
+| **Full AI Asset Pipeline** (image-to-3D, PBR materials, packs, rigging/animation, images, audio, video) | **Paid Credits** · Mint OAuth required | `https://mcp.mint.gg/mcp` | GLB, PBR maps, rigged/animated outputs (Modeler itself does not rig or animate) |
 | **REST Format Conversion API** | Mint account / API access | [3D Model API](https://mint.gg/3d-model-api) (`POST /v1/models/{modelId}:convert`) | Converts finished assets to `glb`, `fbx`, `obj`, `stl`, `usdz` |
 | **Local Blender Scene Control** (optional pairing) | **Free** · Local Blender + Python | Community `uvx mcp-for-blender` (unaffiliated with Blender Foundation) or Blender Lab's server | Live mesh edits, modifiers, lighting, materials, and exports on local `.blend` scenes |
 
@@ -26,7 +26,7 @@ Every endpoint below works without spending Credits:
   - *"Use Mint to find a free treasure chest and show me the preview and GLB download."*
   - *"Build a small Three.js scene with free models from Mint: a cabin, pine trees and a campfire."*
   - *"Use Mint to make a keychain with the name Emma and give me the GLB and STL."*
-- **No-account Free 3D Library MCP (`https://mcp.mint.gg/mcp/library`):** Searches and previews 700+ human-made and scanned CC0 GLBs with no Mint account and no OAuth — [Add Free 3D Models to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Mint+Free+3D+Models&connectorUrl=https%3A%2F%2Fmcp.mint.gg%2Fmcp%2Flibrary) · [Add to Cursor](https://cursor.com/link/mcp/install?name=mint-library&config=eyJ1cmwiOiJodHRwczovL21jcC5taW50LmdnL21jcC9saWJyYXJ5In0%3D) · [Setup guide](https://mcp.mint.gg/?utm_source=github&utm_medium=readme&utm_campaign=mint_agent_skills#free-library):
+- **No-account Free 3D Library MCP (`https://mcp.mint.gg/mcp/library`):** Searches and previews 700+ human-made and scanned CC0 GLBs with no Mint account and no OAuth — [Add Free 3D Models to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Mint+Free+3D+Models&connectorUrl=https%3A%2F%2Fmcp.mint.gg%2Fmcp%2Flibrary) · [Add to Cursor](https://cursor.com/link/mcp/install?name=mint-library&config=eyJ1cmwiOiJodHRwczovL21jcC5taW50LmdnL21jcC9saWJyYXJ5In0%3D) · [Setup guide](https://mcp.mint.gg/#free-library):
 
 ```sh
 claude mcp add --transport http mint-library https://mcp.mint.gg/mcp/library
@@ -37,7 +37,7 @@ codex mcp add mint-library --url https://mcp.mint.gg/mcp/library
 
 ## Copy-Paste Streamable HTTP Configs
 
-Use **`https://mcp.mint.gg/mcp`** for the full catalog (3D models, Gaussian splat worlds, PBR materials, asset packs, animation, images, audio, and video), or swap in **`https://mcp.mint.gg/mcp/3d`** for the focused 3D-only Modeler toolset. Both endpoints use Streamable HTTP and browser OAuth with Dynamic Client Registration.
+Use **`https://mcp.mint.gg/mcp`** for the full catalog (3D models, PBR materials, asset packs, animation, images, audio, and video), or swap in **`https://mcp.mint.gg/mcp/3d`** for the focused 3D-only Modeler toolset. Both endpoints use Streamable HTTP and browser OAuth with Dynamic Client Registration.
 
 ### Claude Desktop (and claude.ai)
 
@@ -192,7 +192,7 @@ Run Mint MCP and a local Blender MCP server side by side so your agent creates t
 
 ## What the plugin includes
 
-The Mint MCP server lets AI agents organize work in Projects, read account and asset state, start Modeler/world/model/asset-pack/material/Image/audio generation, edit generated Images, upload reference images, run preview approval flows, trigger post-processing, fetch downloadable artifacts, and retrieve remote RAD runtime manifests for worlds.
+The Mint MCP server lets AI agents organize work in Projects, read account and asset state, start Modeler/model/asset-pack/material/Image/audio generation, edit generated Images, upload reference images, run preview approval flows, trigger post-processing, fetch downloadable artifacts, and retrieve remote RAD runtime manifests for the worlds an account already has.
 
 This package bundles:
 
@@ -246,14 +246,14 @@ To test locally before publishing, run `pnpm pack` in this directory and execute
 ## Skills
 
 - **`mint-3d`** (`/mcp/3d`): generate or revise a textured GLB model from text with an agreed Credit cap, open owned models in the interactive 3D viewer, list models, check Credits, download GLB artifacts, and state `/mcp/3d` scope limits.
-- **`mint-generate`** (`/mcp`): start model, world, asset-pack, material, Image, or audio generation; edit owned finished Images as immutable derivatives; upload local image bytes to Mint CDN; revise/approve previews; regenerate failed final asset-pack items; optimize or animate succeeded models; fetch durable artifact/animation download URLs; continue in a Mint chat.
+- **`mint-generate`** (`/mcp`): start model, asset-pack, material, Image, or audio generation; edit owned finished Images as immutable derivatives; upload local image bytes to Mint CDN; revise/approve previews; regenerate failed final asset-pack items; optimize or animate succeeded models; fetch durable artifact/animation download URLs; continue in a Mint chat.
 - **`mint-read`** (`/mcp`): inspect identity, Credits, active/recent Projects, owned assets across types, statuses, preview images, handoff links, and artifact/animation descriptors without direct download URLs.
 
 ## Agent Workflow
 
 1. Call `who_am_i` once before the first billable multi-asset workflow; proceed only when `preflight.readyForAssetPipeline` is true.
 2. For chat-based generation, select a Project with `list_projects` (or create one) and pass `project_id` whenever `chat_id` is absent. Modeler uses an account-owned Modeler session instead.
-3. Prefer discrete models or asset packs for scene composition; start a world only when explicitly requested or approved.
+3. Prefer discrete models or asset packs for scene composition.
 4. Keep start/revision tools on default `auto` mode unless the user asks to review/approve previews first.
 5. Follow `nextSteps`: use `wait_for_status` → `get_asset_artifact_manifest` for one asset, or `wait_for_many` → `get_asset_artifact_manifests` for 2–25 handles (preserving per-asset failures).
 6. For wait tools, omit `timeout_ms` (`30000` default) or pass `<= 60000`; repeat short waits instead of inventing longer timeouts.
