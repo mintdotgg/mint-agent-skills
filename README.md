@@ -116,7 +116,7 @@ Run `/mcp` → select `mint` → **Authenticate**, then paste the browser auth c
 
 ### VS Code & GitHub Copilot
 
-One-click install: [Add Mint to VS Code](vscode:mcp/install?%7B%22name%22%3A%22mint%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.mint.gg%2Fmcp%22%7D). Or add `.vscode/mcp.json`:
+One-click install: [Add Mint to VS Code](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522mint%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fmcp.mint.gg%252Fmcp%2522%257D). Or add `.vscode/mcp.json`:
 
 ```json
 {
