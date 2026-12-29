@@ -3,7 +3,7 @@
 **Mint MCP** is a hosted **3D MCP server** (`https://mcp.mint.gg/mcp` and 3D-only `https://mcp.mint.gg/mcp/3d`) over Streamable HTTP with OAuth — no API keys, client secrets, or local GPU required. Connect Claude Desktop, Claude Code, Cursor, Codex CLI, Antigravity, VS Code, Windsurf, or Hermes to generate and revise textured **GLB 3D models**, inspect them in an interactive viewer, and download files for **Blender MCP**, **Unity**, **Unreal Engine**, **Godot**, and **Three.js**.
 
 - **Free with no account:** Browse and download **9,251 free CC0 3D models** (`8,529` Mint originals + `722` external CC0 GLB imports; GLB on every model page, direct FBX, OBJ+MTL, STL & USDZ on eligible Mint originals) plus **6,647 verified live transparent PNG cutouts**, and run local browser 3D tools with zero uploads.
-- **Free MCP tools (0 Credits):** Connect `https://mcp.mint.gg/mcp` for `search_free_3d_models`, `show_free_3d_model`, and `make_simple_3d_model` at **0 Credits**, or use the separate no-account **Free 3D Library MCP** (`https://mcp.mint.gg/mcp/library`) and no-key **Search JSON API** (`https://mint.gg/free-3d-models/search.json`).
+- **Free MCP tools (0 Credits):** Connect `https://mcp.mint.gg/mcp` for `search_free_3d_models`, `show_free_3d_model`, and `make_simple_3d_model` at **0 Credits**, or use the separate no-account **Free 3D Library MCP** (`https://mcp.mint.gg/mcp/library`), no-account **3D Print Maker MCP** (`https://mcp.mint.gg/mcp/print` — `make_3d_print`, `list_3d_prints`), and no-key **Search JSON API** (`https://mint.gg/free-3d-models/search.json`).
 - **Paid Credits for custom AI generation:** Text-to-3D, image-to-3D, revisions, PBR materials, asset packs, animation, images, audio, and video require an active Mint account and sufficient **Mint Credits** (non-expiring Credit Packs start at `$5` at [mint.gg/packs](https://mint.gg/packs); [plans & pricing](https://docs.mint.gg/guides/pricing-credits-and-packs)). Read-only MCP calls (`who_am_i`, `get_credits_balance`, `list_my_assets`, `open_model`) use **0 Credits**.
 
 ## 2026 3D MCP Capability Matrix
@@ -11,6 +11,7 @@
 | Capability | Access & Cost | Endpoint / Tool Surface | Formats & Notes |
 | --- | --- | --- | --- |
 | **CC0 3D Model Library & Simple 3D Maker** (`9,251` models: `8,529` Mint originals + `722` external CC0 GLB imports) | **Free** · Zero Credits · Commercial CC0 1.0 | `https://mcp.mint.gg/mcp` (`search_free_3d_models`, `show_free_3d_model`, `make_simple_3d_model`), no-account `https://mcp.mint.gg/mcp/library` (700+ human-made/scanned), [Search JSON API](https://mint.gg/free-3d-models/search.json?q=pine+tree) ([OpenAPI](https://mint.gg/free-3d-models/openapi.json)), Web ([mint.gg/free-3d-models](https://mint.gg/free-3d-models)) & [Mint Blender add-on](https://docs.mint.gg/integrations/blender-addon) | GLB on every model page; direct FBX, OBJ+MTL, STL & USDZ on eligible Mint originals |
+| **3D Print Maker MCP** (200+ parametric printable parts; plain geometry, not AI) | **Free** · No account · Zero Credits | `https://mcp.mint.gg/mcp/print` (`make_3d_print`, `list_3d_prints`) & [Setup](https://mcp.mint.gg/#3d-print) | STL in millimeters (plus colored 3MF under 60k tris) and interactive 3D preview |
 | **Verified Live Transparent PNG Cutouts** (`6,647` assets) | **Free** · No account · Commercial CC0 1.0 | Mint CC0 catalog | Ready-to-composite transparent PNG cutouts paired with 3D assets |
 | **Local Browser 3D Tools** (zero upload, client-side) | **Free** · No sign-up | [3D Viewer](https://mint.gg/3d-viewer) · [STL Viewer](https://mint.gg/stl-viewer) · [glTF Validator](https://mint.gg/gltf-validator) · [GLB to FBX](https://mint.gg/glb-to-fbx) · [GLB to STL](https://mint.gg/glb-to-stl) · [GLB to OBJ](https://mint.gg/glb-to-obj) · [STL Editor](https://mint.gg/stl-editor) | Also: [Polygon Reducer](https://mint.gg/polygon-reducer), [FBX Viewer](https://mint.gg/fbx-viewer), [3MF Viewer](https://mint.gg/3mf-viewer), [STL Repair](https://mint.gg/stl-repair), [glTF to FBX](https://mint.gg/gltf-to-fbx), [OBJ to GLB](https://mint.gg/obj-to-glb), [Gridfinity](https://mint.gg/gridfinity-generator), [Lithophane](https://mint.gg/lithophane-maker) |
 | **Custom AI Text-to-3D & Revisions (Modeler)** | **Paid Credits** · Mint OAuth required | `https://mcp.mint.gg/mcp/3d` or `/mcp` (`start_modeler_generation`, `revise_modeler_model`, `open_model`) | Textured static **GLB**; Low reserves 2,000 Credits, Medium 8,000, High 25,000, Max 100,000, Ultra 625,000 (charged actual usage up to cap) |
@@ -33,6 +34,13 @@ claude mcp add --transport http mint-library https://mcp.mint.gg/mcp/library
 codex mcp add mint-library --url https://mcp.mint.gg/mcp/library
 ```
 
+- **No-account 3D Print Maker MCP (`https://mcp.mint.gg/mcp/print`):** Builds 200+ kinds of parametric 3D-printable parts (`make_3d_print`, `list_3d_prints`) from plain words as STL and 3MF with interactive 3D preview and no Mint account or OAuth — [Add 3D Print Maker to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Mint+3D+Print+Maker&connectorUrl=https%3A%2F%2Fmcp.mint.gg%2Fmcp%2Fprint) · [Add to Cursor](https://cursor.com/link/mcp/install?name=mint-print&config=eyJ1cmwiOiJodHRwczovL21jcC5taW50LmdnL21jcC9wcmludCJ9) · [Setup guide](https://mcp.mint.gg/#3d-print):
+
+```sh
+claude mcp add --transport http mint-print https://mcp.mint.gg/mcp/print
+codex mcp add mint-print --url https://mcp.mint.gg/mcp/print
+```
+
 - **No-API-key Search JSON API:** `curl -fsS 'https://mint.gg/free-3d-models/search.json?q=pine+tree&limit=3'` ([OpenAPI 3.1](https://mint.gg/free-3d-models/openapi.json) · [Full catalog JSON](https://mint.gg/free-3d-models/catalog.json)).
 
 ## Copy-Paste Streamable HTTP Configs
@@ -42,7 +50,11 @@ Use **`https://mcp.mint.gg/mcp`** for the full catalog (3D models, PBR materials
 ### Claude Desktop (and claude.ai)
 
 1. [Add Mint to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Mint&connectorUrl=https%3A%2F%2Fmcp.mint.gg%2Fmcp) (confirm `https://mcp.mint.gg/mcp`, or enter `https://mcp.mint.gg/mcp/3d` for 3D-only). Choose **Continue → Register automatically → Connect** and sign in to Mint.
-2. [Open an example chat](https://claude.ai/new?q=Use%20Mint%20to%20check%20my%20Credits.%20I%20want%20a%20low-poly%20red%20desk%20lamp%20as%20a%20GLB.%20Tell%20me%20the%20cost%20and%20wait%20for%20my%20approval%20before%20generating.) or send:
+2. Try a **0-Credit** request first — [Open a free 3D treasure chest chat](https://claude.ai/new?q=Use%20Mint%20to%20find%20a%20free%20CC0%20treasure%20chest%20and%20show%20me%20the%203D%20preview%20and%20GLB%20download%20link.) or send:
+
+> Use Mint to find a free CC0 treasure chest and show me the 3D preview and GLB download link.
+
+For a custom paid AI build (uses Mint Credits), ask Claude to check your Credits and confirm the budget first:
 
 > Use Mint to check my Credits. I want a low-poly red desk lamp as a GLB. Tell me the cost and wait for my approval before generating.
 
