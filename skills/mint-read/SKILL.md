@@ -15,6 +15,13 @@ For ready-made models, use a Mint connection that exposes `search_free_3d_models
 2. Check the names and triangle counts. If `match` is `related`, label the results as alternatives. If nothing fits, say so and ask before relaxing a constraint or starting paid work.
 3. For a preview, pass a returned `slug` to `show_free_3d_model` when available. Share the model’s `pageUrl` and use its `glbUrl` for the CC0 file. A public slug cannot identify an owned asset.
 
+### When a search comes back empty
+
+- Keep the original constraints. For a multi-object request, search each missing object separately. If a name has a clear synonym, try it once with the same filters. Stop if that also fails.
+- A miss on `/mcp/library` covers only that collection. If the full Mint server is already connected and the user allows Mint originals, repeat the search there with the same filters. A request for a scan or a human-made model must stay within that scope.
+- On the full server, check `lowPolyModels` and `freeAlternative` when present. For a simplified model, share its `pageUrl` and note that downloading it requires a free account. Do not substitute the original GLB for the lighter mesh.
+- A suggested call is not a result. Compare its arguments with the request. Ask before changing style, raising the triangle limit, or making a new object. For example, if a stylized toaster is unavailable, ask whether another style works. Never treat a miss as permission to spend Credits.
+
 ## Tools
 
 - `open_mint`: open Mint's interactive Home when the user asks to open Mint or the Mint plugin. Chat launches prefer inline display and provide Expand for the full library. Sidebar launching remains available. The UI also has Explore for featured public models, worlds, packs, materials, and starter Projects. Public Add to chat selections are references, not owned assets; Use project explicitly copies a starter into the connected account. This is a read-only action and does not start generation or spend credits. Use the host's opener result instead of returning a website link as a substitute.
