@@ -179,6 +179,23 @@ Add to `~/.codeium/windsurf/mcp_config.json` (swap `/mcp` for `/mcp/3d` for 3D-o
 
 *(Devin CLI / Desktop users can also run `devin mcp add mint https://mcp.mint.gg/mcp && devin mcp login mint`.)*
 
+### Agent Foundation (a13n)
+
+Add the full Mint catalog (`https://mcp.mint.gg/mcp`) with OAuth dynamic client registration from the [Mint listing on Agent Foundation](https://a13n.dev/integrations/#mint), or use this Harness UI configuration:
+
+```yaml
+schema_version: "2"
+kind: mcp_server
+id: mcp-mint
+name: Mint
+transport:
+  url: https://mcp.mint.gg/mcp
+  oauth:
+    registration: dcr
+```
+
+Complete OAuth sign-in in your browser when prompted for your own assets or paid generation; read-only free catalog search requires 0 Credits.
+
 ## Blender MCP, Unity, Unreal Engine & Godot Workflow
 
 Mint MCP generates and retrieves **textured GLB 3D models** with zero local DCC setup, then hands off cleanly to Blender and every major game engine.
